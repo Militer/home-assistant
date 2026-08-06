@@ -1,0 +1,4 @@
+.idea
+.env.prod
+.DS_Store
+.env
